@@ -1,0 +1,2 @@
+- name: Sonarless Code Scan
+  uses: gitricko/sonarless@v1.4
